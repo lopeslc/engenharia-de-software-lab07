@@ -1,6 +1,6 @@
+import java.util.Arrays;
 import java.util.Random;
 import java.util.Scanner;
-import java.util.Arrays;
 
 public class DesafioVetorCorreto {
     public static void main(String[] args) {
@@ -50,4 +50,14 @@ public class DesafioVetorCorreto {
             } else if (numeros[meio] < valorBusca) {
                 inicio = meio + 1;
             } else {
-                fim = meio
+                fim = meio - 1;
+            }
+        }
+
+        if (!encontrado) {
+            System.out.println("Número NÃO encontrado no vetor.");
+        }
+
+        scanner.close();
+    }
+}
